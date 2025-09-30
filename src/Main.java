@@ -39,7 +39,7 @@ public class Main {
                 library.searchBook(search);
                 break;
             case 4:
-                String memberName = input.getInput("Member name: ");
+                String memberName = input.getInput("Member name");
                 System.out.println("Member types:\n1) Student\n2) Teacher");
                 Member member = (input.getNumber(1, 2) == 1) ? new StudentMember(memberName) : new TeacherMember(memberName);
                 library.addMember(member);

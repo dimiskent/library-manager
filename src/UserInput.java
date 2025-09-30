@@ -8,11 +8,6 @@ public class UserInput {
     public void close() {
         scanner.close();
     }
-    public boolean askToContinue() {
-        System.out.print("Continue? y/N");
-        char letter = scanner.next().toLowerCase().charAt(0);
-        return letter == 'y';
-    }
     public int getNumber(int min, int max) {
         int num;
         while(true) {

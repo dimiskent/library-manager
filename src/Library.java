@@ -4,8 +4,8 @@ import java.util.List;
 import java.util.Map;
 
 public class Library {
-    private Map<Integer, Book> books;
-    private List<Member> members;
+    private final Map<Integer, Book> books;
+    private final List<Member> members;
     public Library() {
         books = new HashMap<>();
         members = new ArrayList<>();
